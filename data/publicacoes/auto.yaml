@@ -29,12 +29,31 @@
   acesso_aberto: true
   url_oa: https://www.researchsquare.com/article/rs-11029336/latest.pdf
   citacoes: 0
-  resumo: Abstract Decarbonization is increasingly constrained by finite cumulative carbon budgets and by the speed of structural and technological change. This study evaluates the conditional structural viability of Reference, 1.5°C, 2°C, NDC, and Energy Justice pathways across ten world regions. Region-specific baseline trajectories for population, GDP, primary energy consumption, and CO 2 emissions are generated through an out-of-sample evaluated multi-model forecasting framework. Mitigation pathways are then constructed through iterative scaling under historically calibrated annual transition bounds and assessed using rolling Cobb–Douglas diagnostics, emissions-intensity decomposition, and technology-specific mitigation matching. The results show that the 1.5°C-oriented pathway remains substantially above its adopted 276 GtCO 2 budget and retains unmet mitigation under all technology-deployment assumptions. The NDC pathway also remains technologically incomplete, whereas Energy Justice
-    approaches high coverage under recent and medium-term deployment rates but retains residual implementation gaps. The modeled 2°C pathway shows near-complete coverage of the gross positive region-year mitigation requirement across the three deployment assumptions; however, cumulative emissions remain slightly above the adopted 978 GtCO 2 budget. Gross technology-matching requirements are therefore distinguished from the net global cumulative emissions difference.
+  resumo: Decarbonization is increasingly constrained by finite cumulative carbon budgets and by the speed of structural and technological change. This study evaluates the conditional structural viability of Reference, 1.5°C, 2°C, NDC, and Energy Justice pathways across ten world regions. Region-specific baseline trajectories for population, GDP, primary energy consumption, and CO 2 emissions are generated through an out-of-sample evaluated multi-model forecasting framework. Mitigation pathways are then constructed through iterative scaling under historically calibrated annual transition bounds and assessed using rolling Cobb–Douglas diagnostics, emissions-intensity decomposition, and technology-specific mitigation matching. The results show that the 1.5°C-oriented pathway remains substantially above its adopted 276 GtCO 2 budget and retains unmet mitigation under all technology-deployment assumptions. The NDC pathway also remains technologically incomplete, whereas Energy Justice approaches
+    high coverage under recent and medium-term deployment rates but retains residual implementation gaps. The modeled 2°C pathway shows near-complete coverage of the gross positive region-year mitigation requirement across the three deployment assumptions; however, cumulative emissions remain slightly above the adopted 978 GtCO 2 budget. Gross technology-matching requirements are therefore distinguished from the net global cumulative emissions difference.
   id: doi-10-21203-rs-3-rs-11029336-v1
   doi: 10.21203/rs.3.rs-11029336/v1
   pesquisadores:
   - douglas-oliveira
+- titulo: 'Self-supervised, physics-constrained super-resolution for wind mapping in the absence of high-resolution training references: a case study in Brazil'
+  autores:
+  - José Péricles Freire
+  - Lihki Rubio
+  - Jin Yang
+  - Carlos Eduardo Velasquez
+  ano: 2026
+  tipo: artigo
+  veiculo: GeoInformatica
+  acesso_aberto: true
+  url_oa: https://link.springer.com/content/pdf/10.1007/s10707-026-00601-2.pdf
+  citacoes: 0
+  resumo: Planning renewable-energy expansion at the national scale requires wind maps far more detailed than sparse meteorological networks and coarse reanalysis grids can typically offer. This study introduces PC-SRCNN, a physics-constrained, self-supervised super-resolution framework that lifts ERA5 wind fields over Brazil from a native 0.25° grid to 0.025°, folding in soft regularization terms for horizontal kinematic consistency and the logarithmic vertical wind profile. The model was evaluated against observations from 190 meteorological stations from Brazil’s INMET network across all twelve months of 2024, benchmarked against IDW, Kriging, U-Net, SRCNN, and a variant constrained only by horizontal kinematics (PC-SRCNN𝜑). The full PC-SRCNN was the only model to outperform native ERA5 with statistical significance in every month, cutting MAE by 5.6–11.0%, reaching vertical-profile R² between 0.80 and 0.87, and posting the lowest error at 133 of the 190 stations (70.0%); the PC-SRCNN𝜑
+    variant, in contrast, performed significantly worse than ERA5, and the purely data-driven models failed to consistently beat it. These findings show that physical regularization aids wind-field super-resolution only when it respects the vertical structure of the atmospheric boundary layer, suggesting the potential of this framework as a computationally lightweight approach for super-resolution wind mapping in settings where conventional numerical downscaling is computationally demanding.
+  id: doi-10-1007-s10707-026-00601-2
+  doi: 10.1007/s10707-026-00601-2
+  pesquisadores:
+  - carlos-velasquez
+  - jose-pericles-freire
 - titulo: 'Stacked ML-GARCH for Bitcoin Risk Forecasting: A Novel Ensemble Approach for Superior Value-at-Risk Estimation'
   autores:
   - Lihki Rubio
@@ -101,7 +120,7 @@
   tipo: artigo
   veiculo: Annals of Nuclear Energy
   acesso_aberto: false
-  citacoes: 2
+  citacoes: 3
   id: doi-10-1016-j-anucene-2025-111291
   doi: 10.1016/j.anucene.2025.111291
   pesquisadores:
@@ -141,7 +160,7 @@
   tipo: artigo
   veiculo: Annals of Nuclear Energy
   acesso_aberto: false
-  citacoes: 2
+  citacoes: 4
   id: doi-10-1016-j-anucene-2025-111234
   doi: 10.1016/j.anucene.2025.111234
   pesquisadores:
@@ -181,7 +200,7 @@
   - Antonella Lombardi Costa
   - Carlos Eduardo Velasquez
   - Douglas Silva
-  - Gustavo Moura
+  - Gustavo Nikolaus Pinto de Moura
   ano: 2024
   tipo: congresso
   veiculo: Anais da Semana Nacional de Engenharia Nuclear e da Energia e Ciências das Radiações
@@ -202,7 +221,7 @@
   tipo: artigo
   veiculo: Sustainable Energy Technologies and Assessments
   acesso_aberto: false
-  citacoes: 19
+  citacoes: 23
   id: doi-10-1016-j-seta-2024-104063
   doi: 10.1016/j.seta.2024.104063
   pesquisadores:
@@ -230,7 +249,7 @@
   - Maria Luiza SIlvia Gonçalves
   - Antonella Lombardi Costa
   - Carlos Eduardo Velasquez
-  - Gustavo Moura
+  - Gustavo Nikolaus Pinto de Moura
   - Douglas Silva
   ano: 2024
   tipo: congresso
@@ -292,7 +311,7 @@
   tipo: artigo
   veiculo: Nuclear Engineering and Design
   acesso_aberto: false
-  citacoes: 9
+  citacoes: 10
   id: doi-10-1016-j-nucengdes-2023-112692
   doi: 10.1016/j.nucengdes.2023.112692
   pesquisadores:
@@ -307,7 +326,7 @@
   tipo: artigo
   veiculo: Renewable and Sustainable Energy Reviews
   acesso_aberto: false
-  citacoes: 9
+  citacoes: 10
   id: doi-10-1016-j-rser-2023-113952
   doi: 10.1016/j.rser.2023.113952
   pesquisadores:
@@ -351,7 +370,7 @@
   tipo: artigo
   veiculo: Energy
   acesso_aberto: false
-  citacoes: 62
+  citacoes: 72
   id: doi-10-1016-j-energy-2023-127365
   doi: 10.1016/j.energy.2023.127365
   pesquisadores:
@@ -368,7 +387,7 @@
   veiculo: Energy
   acesso_aberto: true
   url_oa: https://doi.org/10.2139/ssrn.3962661
-  citacoes: 90
+  citacoes: 104
   id: doi-10-1016-j-energy-2022-123483
   doi: 10.1016/j.energy.2022.123483
   pesquisadores:
@@ -383,7 +402,7 @@
   veiculo: Revista Tecnologia e Sociedade
   acesso_aberto: true
   url_oa: https://periodicos.utfpr.edu.br/rts/article/download/14641/9100
-  citacoes: 0
+  citacoes: 2
   resumo: A demanda por energia elétrica encontra-se em constante crescimento, visto que está diretamente ligada ao desenvolvimento e modernização da sociedade. Utiliza-se este tipo de energia para iluminação, como força para movimentar motores e máquinas e para o funcionamento de diversos itens elétricos e eletrônicos. Na matriz elétrica Brasileira, apesar da fonte hidrelétrica ser predominante (64,9%), cerca de 9,3% da matriz é composta por termelétricas a gás natural. Neste cenário, encontra-se a termelétrica localizada no município de Ibirité/MG, que utiliza como fonte de energia o gás natural e possui uma capacidade de geração de 226 MW. O presente trabalho analisa os impactos à saúde e a quantificação monetária destes por doenças respiratórias e cardiovasculares que podem ser ocasionadas pelas emissões de poluentes ao redor da usina termelétrica de Ibirité. Tendo em consideração os dados geográficos, meteorológicos e operação da usina para geração de energia elétrica. Para obter os
     resultados dos impactos gerados, utilizou-se o modelo SIMPACTS (Simplified Approach for Estimating Impacts of Electricity Generation) que considera uma área de 25 km2 ao redor da usina. Este modelo utiliza as características da usina termelétrica (altura da chaminé, velocidade e temperatura do vapor de saída etc.), a emissão de poluentes da usina (SO2, NOX e MP10) e a densidade populacional ao redor da usina, para calcular os custos ocasionados por doenças respiratórias como asma (uso de broncodilatador), sintomas respiratórios crônicos menores, mortalidade infantil e mortalidade aguda.
   id: doi-10-3895-rts-v18n54-14641
@@ -415,13 +434,13 @@
   - Fidéllis Bitencourt Gonzaga Louzada e Estanislau
   - Carlos Eduardo Velasquez
   - Ângela Fortini
-  - Gustavo Moura
+  - Gustavo Nikolaus Pinto de Moura
   ano: 2022
   tipo: artigo
   veiculo: International Journal of Sustainable Energy Planning and Management
   acesso_aberto: true
   url_oa: https://journals.aau.dk/index.php/sepm/article/download/7349/6297
-  citacoes: 5
+  citacoes: 6
   resumo: Competition for water use, population growth, territorial expansion for housing, the finitude of fossil fuels, climate change, and the lack of consistent and continuous energy planning are some of the existing problems related to planning and monitoring energy supply systems. This work presents an integrated analysis of the water-energy-emissions nexus using two computational models simultaneously in order to consider a case study for the modeling of hydropower plants. The main results include the reduction in hydropower generation at the end of the study horizon (2019 – 2049) between (-16.8%) and (-7.8%) considering water restriction scenarios. Final electricity demand, in the reference scenario, increased 40.8% and, in alternative scenarios, there was an increase between 63.6% and 89.5% when reductions in the rainfall regime were considered.
   id: doi-10-54337-ijsepm-7349
   doi: 10.54337/ijsepm.7349
@@ -481,7 +500,7 @@
   veiculo: International Journal of Energy Research
   acesso_aberto: true
   url_oa: https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/er.6452
-  citacoes: 5
+  citacoes: 6
   resumo: National energy planning aims to develop short to long-term strategies based on a holistic assessment of all available energy sources, guiding trends, and delimiting alternatives to expand the energy segment. In order to maintain the expansion of the electricity supply system while reducing greenhouse gas emissions, it is essential to use alternative low-carbon energy sources. The present work aims to use the modeling tool MESSAGE to analyze and evaluate a system of electricity generation from nuclear sources since nuclear energy is an important complementary option for the national energy mix. Thus, this work assesses in an integrated way the national nuclear energy system from its beginning (1983) until 2050. The use of this modeling tool allows a comprehensive analysis of the energy system including energy demand from domestic resources, energy conversion technologies, money flows, investment requirements, and emissions. Therefore, these results provide a basis to support decision-makers
     to choose the most appropriate energy mix for national energy planning.
   id: doi-10-1002-er-6452
@@ -499,7 +518,7 @@
   tipo: artigo
   veiculo: Progress in Nuclear Energy
   acesso_aberto: false
-  citacoes: 23
+  citacoes: 26
   id: doi-10-1016-j-pnucene-2021-103747
   doi: 10.1016/j.pnucene.2021.103747
   pesquisadores:
@@ -515,7 +534,7 @@
   veiculo: Energy Strategy Reviews
   acesso_aberto: true
   url_oa: https://www.sciencedirect.com/science/article/pii/S2211467X20300663/pdf
-  citacoes: 18
+  citacoes: 20
   resumo: The country with the highest nuclear power contribution to its energy matrix is France with 72.28%. The French nuclear history reveals that they trust in reprocessing option since an early stage of the nuclear power plants. Therefore, this work is devoted to studying the two options of a fuel cycle, i.e., Open Fuel Cycle (OFC) and Closed Fuel Cycle (CFC) for this country and the economics of each scenario. The assessment begins using the MESSAGE, since the first official registration by the International Atomic Energy Agency (IAEA), which is in 1970 and tries to follow the model until 2016. After that, the MESSAGE adjusts the energy planning to fit best until 2034 remaining the nuclear activity in this country. The results show the best reactor option to supply 50000 MWyr until 2034 using the two fuel cycle models. Finally, it is shown the amount of resources needed to maintain the nuclear power industry in France and justify the French option of the fuel cycle based on the economic
     results. The results show the use of nuclear resources taking advantage of a closed fuel cycle. The idea is to show the sustainability of a closed fuel cycle, applying this methodology to countries in nuclear development with a different scenario.
   id: doi-10-1016-j-esr-2020-100513
@@ -531,7 +550,7 @@
   tipo: artigo
   veiculo: Nuclear Engineering and Design
   acesso_aberto: false
-  citacoes: 14
+  citacoes: 15
   id: doi-10-1016-j-nucengdes-2020-110514
   doi: 10.1016/j.nucengdes.2020.110514
   pesquisadores:
@@ -567,7 +586,7 @@
   veiculo: Revista Tecnologia e Sociedade
   acesso_aberto: true
   url_oa: https://periodicos.utfpr.edu.br/rts/article/download/9647/6444
-  citacoes: 0
+  citacoes: 1
   resumo: The first nuclear reactor built in 1947 had a research purpose, but the first commercial reactor power station was built nine years later at Windscale, England. After that, 45 reactors were built until 1995 for electricity production. Currently, 30 of them are permanently shutdown and 15 are still operational which comprises around 19% of the United Kingdom (UK) energy matrix. Despite the last reactor built in 1995 was a PWR - SIZEWELL-B connected to the grid 23 years ago, the UK government plan to build new generation plants to supply 19 GWe until 2025 and aims to have an additional 16 GWe until 2023. Nevertheless, half of the current capacity should be retired by 2025 and the rest of the AGR generation until 2030. Therefore, the UK nuclear energy system is modeled taking into consideration the retirement and construction of different reactors. The results show the UK nuclear energy system and the reactor transition from old AGRs to a new generation of nuclear reactors. Also,
     economic features and spent fuel produced due to the nuclear activity up to 2035 are presented.
   id: doi-10-3895-rts-v15n37-9647
@@ -587,7 +606,7 @@
   tipo: artigo
   veiculo: Nuclear Engineering and Design
   acesso_aberto: false
-  citacoes: 5
+  citacoes: 6
   id: doi-10-1016-j-nucengdes-2018-06-024
   doi: 10.1016/j.nucengdes.2018.06.024
   pesquisadores:
@@ -656,7 +675,7 @@
   veiculo: International Journal of Energy Research
   acesso_aberto: true
   url_oa: https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/er.3895
-  citacoes: 2
+  citacoes: 3
   resumo: The aim is to update the evaluated nuclear data library (ENDL) for nuclides used to simulate accelerator driven systems with JEFF3.1, JEFF3.2, and ENDF/B-VII.1. The applied methodology was, first of all, reproduced to 3 ENDL comparing the cross sections with the ADS Nuclear Data Library at 293.6 K. Second, libraries were processed at working temperature at 1200 K in containing fissile/fissionable material and 900 K for the remaining regions. Third, it is performed a criticality calculation at steady state using all temperatures processed at room temperature and working temperature and compared. Results, indicates the suitable ENDL to perform future burnup calculations.
   id: doi-10-1002-er-3895
   doi: 10.1002/er.3895
@@ -689,8 +708,9 @@
   tipo: artigo
   veiculo: Journal of Fusion Energy
   acesso_aberto: true
-  url_oa: http://hdl.handle.net/1843/44983
-  citacoes: 23
+  url_oa: https://doi.org/10.1007/s10894-016-0080-3
+  citacoes: 24
+  resumo: Spent fuel reprocessed by UREX+ technique and spiked with thorium was submitted to a neutron irradiation in two different fusion–fission systems. One based on magnetic confinement and the other one on inertial confinement. The goal is to compare and find the better fusion system to induce transmutation with increased its efficiency. Results indicate that the fusion system based on a Tokamak has greater transmutation values.
   id: doi-10-1007-s10894-016-0080-3
   doi: 10.1007/s10894-016-0080-3
   pesquisadores:
@@ -799,7 +819,7 @@
   tipo: artigo
   veiculo: Annals of Nuclear Energy
   acesso_aberto: false
-  citacoes: 4
+  citacoes: 5
   id: doi-10-1016-j-anucene-2015-06-018
   doi: 10.1016/j.anucene.2015.06.018
   pesquisadores:
@@ -882,7 +902,7 @@
   tipo: artigo
   veiculo: Brazilian Journal of Physics
   acesso_aberto: false
-  citacoes: 16
+  citacoes: 17
   id: doi-10-1007-s13538-012-0081-2
   doi: 10.1007/s13538-012-0081-2
   pesquisadores:
