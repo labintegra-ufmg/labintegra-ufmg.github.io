@@ -139,7 +139,7 @@
   tipo: artigo
   veiculo: Clean Technologies and Environmental Policy
   acesso_aberto: false
-  citacoes: 2
+  citacoes: 4
   id: doi-10-1007-s10098-025-03286-7
   doi: 10.1007/s10098-025-03286-7
   pesquisadores:
@@ -160,7 +160,7 @@
   tipo: artigo
   veiculo: Annals of Nuclear Energy
   acesso_aberto: false
-  citacoes: 4
+  citacoes: 5
   id: doi-10-1016-j-anucene-2025-111234
   doi: 10.1016/j.anucene.2025.111234
   pesquisadores:
@@ -370,7 +370,7 @@
   tipo: artigo
   veiculo: Energy
   acesso_aberto: false
-  citacoes: 72
+  citacoes: 73
   id: doi-10-1016-j-energy-2023-127365
   doi: 10.1016/j.energy.2023.127365
   pesquisadores:
@@ -387,7 +387,7 @@
   veiculo: Energy
   acesso_aberto: true
   url_oa: https://doi.org/10.2139/ssrn.3962661
-  citacoes: 104
+  citacoes: 107
   id: doi-10-1016-j-energy-2022-123483
   doi: 10.1016/j.energy.2022.123483
   pesquisadores:
@@ -453,7 +453,7 @@
   doi: 10.2139/ssrn.3962661
   pesquisadores:
   - carlos-velasquez
-  citacoes: 73
+  citacoes: 74
 - titulo: Comparison of spallation and fusion neutron sources in fuel transmutation and regeneration
   autores:
   - Graiciany de Paula Barros
@@ -481,7 +481,7 @@
   tipo: artigo
   veiculo: Revista Brasileira de Gestão Ambiental e Sustentabilidade
   acesso_aberto: true
-  url_oa: http://revista.ecogestaobrasil.net/v8n18/v08n18a15.pdf
+  url_oa: https://revista.ecogestaobrasil.net/v8n18/v08n18a15.pdf
   citacoes: 0
   resumo: Entre as várias fontes de geração de energia elétrica no mundo, as termoelétricas a carvão são as que mais contribuem para a oferta de energia elétrica, entretanto emitem grandes quantidades de poluentes na atmosfera. O presente estudo busca quantificar os danos à saúde devido às emissões dos poluentes produzidas na Termoelétrica a carvão mineral no Município de Figueira, localizada no Estado do Paraná, que tem capacidade de geração elétrica de 20 MW. Este estudo é realizado em duas áreas, no município de Figueira (25 km2) e englobando outros municípios nas proximidades (2.500 km2). Para calcular os impactos socioambientais ocasionados pelo funcionamento da usina, utiliza-se o SIMPACTS, que estima e quantifica os custos de danos ambientais e à saúde pelas emissões dos gases SOx, NOx e de material particulado, além de mostrar sua dispersão em torno da usina. Os danos para o Município de Figueira custam em média US$ 56,60/GWh, atingindo no ano de maior poluição um total de US$ 127,60/GWh.
     Levando em consideração a região no entorno (2.500 km2), a média dos custos dos impactos pela poluição aumenta para US$ 4.475,50/GWh, com um pico de US$ 17.675,30/GWh, em 2017. Os resultados evidenciam uma disparidade dos impactos entre os anos de maior e menor emissão de poluentes, podendo indicar que um controle rigoroso das emissões pode causar uma redução significativa nos mesmos.
@@ -518,7 +518,7 @@
   tipo: artigo
   veiculo: Progress in Nuclear Energy
   acesso_aberto: false
-  citacoes: 26
+  citacoes: 27
   id: doi-10-1016-j-pnucene-2021-103747
   doi: 10.1016/j.pnucene.2021.103747
   pesquisadores:
@@ -534,7 +534,7 @@
   veiculo: Energy Strategy Reviews
   acesso_aberto: true
   url_oa: https://www.sciencedirect.com/science/article/pii/S2211467X20300663/pdf
-  citacoes: 20
+  citacoes: 22
   resumo: The country with the highest nuclear power contribution to its energy matrix is France with 72.28%. The French nuclear history reveals that they trust in reprocessing option since an early stage of the nuclear power plants. Therefore, this work is devoted to studying the two options of a fuel cycle, i.e., Open Fuel Cycle (OFC) and Closed Fuel Cycle (CFC) for this country and the economics of each scenario. The assessment begins using the MESSAGE, since the first official registration by the International Atomic Energy Agency (IAEA), which is in 1970 and tries to follow the model until 2016. After that, the MESSAGE adjusts the energy planning to fit best until 2034 remaining the nuclear activity in this country. The results show the best reactor option to supply 50000 MWyr until 2034 using the two fuel cycle models. Finally, it is shown the amount of resources needed to maintain the nuclear power industry in France and justify the French option of the fuel cycle based on the economic
     results. The results show the use of nuclear resources taking advantage of a closed fuel cycle. The idea is to show the sustainability of a closed fuel cycle, applying this methodology to countries in nuclear development with a different scenario.
   id: doi-10-1016-j-esr-2020-100513
@@ -550,7 +550,7 @@
   tipo: artigo
   veiculo: Nuclear Engineering and Design
   acesso_aberto: false
-  citacoes: 15
+  citacoes: 17
   id: doi-10-1016-j-nucengdes-2020-110514
   doi: 10.1016/j.nucengdes.2020.110514
   pesquisadores:
@@ -586,7 +586,7 @@
   veiculo: Revista Tecnologia e Sociedade
   acesso_aberto: true
   url_oa: https://periodicos.utfpr.edu.br/rts/article/download/9647/6444
-  citacoes: 1
+  citacoes: 2
   resumo: The first nuclear reactor built in 1947 had a research purpose, but the first commercial reactor power station was built nine years later at Windscale, England. After that, 45 reactors were built until 1995 for electricity production. Currently, 30 of them are permanently shutdown and 15 are still operational which comprises around 19% of the United Kingdom (UK) energy matrix. Despite the last reactor built in 1995 was a PWR - SIZEWELL-B connected to the grid 23 years ago, the UK government plan to build new generation plants to supply 19 GWe until 2025 and aims to have an additional 16 GWe until 2023. Nevertheless, half of the current capacity should be retired by 2025 and the rest of the AGR generation until 2030. Therefore, the UK nuclear energy system is modeled taking into consideration the retirement and construction of different reactors. The results show the UK nuclear energy system and the reactor transition from old AGRs to a new generation of nuclear reactors. Also,
     economic features and spent fuel produced due to the nuclear activity up to 2035 are presented.
   id: doi-10-3895-rts-v15n37-9647
@@ -606,7 +606,7 @@
   tipo: artigo
   veiculo: Nuclear Engineering and Design
   acesso_aberto: false
-  citacoes: 6
+  citacoes: 7
   id: doi-10-1016-j-nucengdes-2018-06-024
   doi: 10.1016/j.nucengdes.2018.06.024
   pesquisadores:
@@ -621,14 +621,14 @@
   tipo: artigo
   veiculo: Annals of Nuclear Energy
   acesso_aberto: false
-  citacoes: 2
+  citacoes: 3
   id: doi-10-1016-j-anucene-2017-04-022
   doi: 10.1016/j.anucene.2017.04.022
   pesquisadores:
   - carlos-velasquez
 - titulo: Sensitivity analysis of a PWR fuel element using zircaloy and silicon carbide claddings
   autores:
-  - Rochkhudson B. de Faria
+  - Rochkhudson Batista de Faria
   - Patrícia A.L. Reis
   - Carlos Eduardo Velasquez
   - Javier González Mantecón
@@ -639,7 +639,7 @@
   tipo: artigo
   veiculo: Nuclear Engineering and Design
   acesso_aberto: false
-  citacoes: 6
+  citacoes: 7
   id: doi-10-1016-j-nucengdes-2017-05-006
   doi: 10.1016/j.nucengdes.2017.05.006
   pesquisadores:
@@ -675,7 +675,7 @@
   veiculo: International Journal of Energy Research
   acesso_aberto: true
   url_oa: https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/er.3895
-  citacoes: 3
+  citacoes: 5
   resumo: The aim is to update the evaluated nuclear data library (ENDL) for nuclides used to simulate accelerator driven systems with JEFF3.1, JEFF3.2, and ENDF/B-VII.1. The applied methodology was, first of all, reproduced to 3 ENDL comparing the cross sections with the ADS Nuclear Data Library at 293.6 K. Second, libraries were processed at working temperature at 1200 K in containing fissile/fissionable material and 900 K for the remaining regions. Third, it is performed a criticality calculation at steady state using all temperatures processed at room temperature and working temperature and compared. Results, indicates the suitable ENDL to perform future burnup calculations.
   id: doi-10-1002-er-3895
   doi: 10.1002/er.3895
@@ -709,7 +709,7 @@
   veiculo: Journal of Fusion Energy
   acesso_aberto: true
   url_oa: https://doi.org/10.1007/s10894-016-0080-3
-  citacoes: 24
+  citacoes: 26
   resumo: Spent fuel reprocessed by UREX+ technique and spiked with thorium was submitted to a neutron irradiation in two different fusion–fission systems. One based on magnetic confinement and the other one on inertial confinement. The goal is to compare and find the better fusion system to induce transmutation with increased its efficiency. Results indicate that the fusion system based on a Tokamak has greater transmutation values.
   id: doi-10-1007-s10894-016-0080-3
   doi: 10.1007/s10894-016-0080-3
@@ -726,7 +726,7 @@
   tipo: artigo
   veiculo: International Journal of Hydrogen Energy
   acesso_aberto: false
-  citacoes: 7
+  citacoes: 10
   id: doi-10-1016-j-ijhydene-2016-02-139
   doi: 10.1016/j.ijhydene.2016.02.139
   pesquisadores:
@@ -743,7 +743,7 @@
   veiculo: International Journal of Hydrogen Energy
   acesso_aberto: true
   url_oa: https://www.sciencedirect.com/science/article/am/pii/S0360319915313586
-  citacoes: 19
+  citacoes: 20
   id: doi-10-1016-j-ijhydene-2016-01-157
   doi: 10.1016/j.ijhydene.2016.01.157
   pesquisadores:
@@ -819,7 +819,7 @@
   tipo: artigo
   veiculo: Annals of Nuclear Energy
   acesso_aberto: false
-  citacoes: 5
+  citacoes: 6
   id: doi-10-1016-j-anucene-2015-06-018
   doi: 10.1016/j.anucene.2015.06.018
   pesquisadores:
@@ -851,7 +851,7 @@
   tipo: artigo
   veiculo: Nuclear Engineering and Design
   acesso_aberto: false
-  citacoes: 4
+  citacoes: 5
   id: doi-10-1016-j-nucengdes-2015-01-022
   doi: 10.1016/j.nucengdes.2015.01.022
   pesquisadores:
@@ -902,7 +902,7 @@
   tipo: artigo
   veiculo: Brazilian Journal of Physics
   acesso_aberto: false
-  citacoes: 17
+  citacoes: 19
   id: doi-10-1007-s13538-012-0081-2
   doi: 10.1007/s13538-012-0081-2
   pesquisadores:
