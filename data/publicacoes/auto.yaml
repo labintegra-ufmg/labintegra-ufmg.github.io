@@ -35,6 +35,22 @@
   doi: 10.21203/rs.3.rs-11029336/v1
   pesquisadores:
   - douglas-oliveira
+- titulo: DOES RESOURCE ABUNDANCE OFFSET FINANCING COSTS? A GEOSPATIAL‐ECONOMIC FRAMEWORK FOR GREEN HYDROGEN PRODUCTION IN BRAZIL AND GERMANY
+  autores:
+  - Douglas S. De Oliveira
+  - Carlos E Velásquez
+  ano: 2026
+  tipo: artigo
+  veiculo: Transformative Energy
+  acesso_aberto: true
+  url_oa: https://www.sciencedirect.com/science/article/pii/S3117463926000377/pdf
+  citacoes: 0
+  resumo: Green hydrogen cost depends jointly on resource quality and cost of capital, yet regional-average capacity factors (CF) can mask how the two interact once sites are selected. We present an open-source geospatial-economic framework that couples multi-criteria site screening, hub-level CF resolution, LCOH decomposition and a two-dimensional WACC frontier, and apply it to Northeast Brazil (resource-rich, high WACC) and North Germany (lower WACC). With CF resolved at the 20 best hubs per region and nominal WACC converted to real rates, Brazilian hydrogen is more expensive at baseline for both solar PV (7.14 vs. 5.95 USD/kg) and onshore wind (4.48 vs. 2.28 USD/kg). For solar, Brazil's 61% higher CF is outweighed by a 6.8 percentage-point higher real WACC, but the gap changes sign under Brazilian single-axis tracking, higher expected Brazilian inflation, or a higher German WACC, so no single parity threshold exists. For wind, Germany's higher net CF at the selected hubs (49.3% vs. 39.4%)
+    keeps the gap positive across the full WACC grid and all 60 technical configurations tested (minimum 0.85 USD/kg). Applying German financing conditions would lower Brazilian LCOH by 3.00 (solar) and 1.73 USD/kg (wind), whereas REHIDRO, modeled as a CAPEX reduction, narrows the gap by only 0.19–0.55 USD/kg. The gap is therefore mainly financing-driven for solar and jointly financing- and siting-driven for wind, and capital-side tax relief alone does not close it. Results refer to production-stage LCOH; delivered and export competitiveness are not assessed.
+  id: doi-10-1016-j-tegy-2026-100037
+  doi: 10.1016/j.tegy.2026.100037
+  pesquisadores:
+  - douglas-oliveira
 - titulo: 'Self-supervised, physics-constrained super-resolution for wind mapping in the absence of high-resolution training references: a case study in Brazil'
   autores:
   - José Péricles Freire
@@ -65,7 +81,7 @@
   veiculo: Mathematics
   acesso_aberto: true
   url_oa: https://www.mdpi.com/2227-7390/14/4/624/pdf?version=1770736895
-  citacoes: 2
+  citacoes: 3
   resumo: Accurately forecasting Bitcoin’s conditional variance is essential for reliable Value-at-Risk (VaR) estimation yet remains challenging due to nonlinear dynamics, volatility clustering, and heavy-tailed return distributions. This study developed a novel stacking ensemble that integrates econometric and machine-learning models through XGBoost meta-learning to produce improved variance forecasts. Hybrid ML–GARCH specifications are incorporated separately to enrich the comparative analysis. All estimators are trained with time-aware cross-validation to ensure temporal coherence and prevent look-ahead bias. Using Bitcoin data from 2014 to 2020, the empirical results show that the stacking ensemble consistently outperforms both standalone and hybrid alternatives in conditional variance forecasting and VaR accuracy, including during periods of severe market stress such as the COVID-19 episode. Residual diagnostics confirm that the ensemble effectively captures persistent temporal dependencies
     in volatility dynamics. Overall, the proposed methodology offers an innovative and interpretable risk-management tool for financial institutions, combining statistical rigor with the adaptability of machine-learning techniques in digital asset markets.
   id: doi-10-3390-math14040624
@@ -387,7 +403,7 @@
   veiculo: Energy
   acesso_aberto: true
   url_oa: https://doi.org/10.2139/ssrn.3962661
-  citacoes: 105
+  citacoes: 106
   id: doi-10-1016-j-energy-2022-123483
   doi: 10.1016/j.energy.2022.123483
   pesquisadores:
@@ -533,7 +549,7 @@
   veiculo: Energy Strategy Reviews
   acesso_aberto: true
   url_oa: https://www.sciencedirect.com/science/article/pii/S2211467X20300663/pdf
-  citacoes: 22
+  citacoes: 24
   resumo: The country with the highest nuclear power contribution to its energy matrix is France with 72.28%. The French nuclear history reveals that they trust in reprocessing option since an early stage of the nuclear power plants. Therefore, this work is devoted to studying the two options of a fuel cycle, i.e., Open Fuel Cycle (OFC) and Closed Fuel Cycle (CFC) for this country and the economics of each scenario. The assessment begins using the MESSAGE, since the first official registration by the International Atomic Energy Agency (IAEA), which is in 1970 and tries to follow the model until 2016. After that, the MESSAGE adjusts the energy planning to fit best until 2034 remaining the nuclear activity in this country. The results show the best reactor option to supply 50000 MWyr until 2034 using the two fuel cycle models. Finally, it is shown the amount of resources needed to maintain the nuclear power industry in France and justify the French option of the fuel cycle based on the economic
     results. The results show the use of nuclear resources taking advantage of a closed fuel cycle. The idea is to show the sustainability of a closed fuel cycle, applying this methodology to countries in nuclear development with a different scenario.
   id: doi-10-1016-j-esr-2020-100513
@@ -638,7 +654,7 @@
   tipo: artigo
   veiculo: Nuclear Engineering and Design
   acesso_aberto: false
-  citacoes: 7
+  citacoes: 8
   id: doi-10-1016-j-nucengdes-2017-05-006
   doi: 10.1016/j.nucengdes.2017.05.006
   pesquisadores:
