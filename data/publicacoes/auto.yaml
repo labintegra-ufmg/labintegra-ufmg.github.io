@@ -38,7 +38,7 @@
 - titulo: DOES RESOURCE ABUNDANCE OFFSET FINANCING COSTS? A GEOSPATIAL‐ECONOMIC FRAMEWORK FOR GREEN HYDROGEN PRODUCTION IN BRAZIL AND GERMANY
   autores:
   - Douglas S. De Oliveira
-  - Carlos E Velásquez
+  - Carlos Eduardo Velasquez
   ano: 2026
   tipo: artigo
   veiculo: Transformative Energy
@@ -302,7 +302,7 @@
   autores:
   - Douglas Silva
   - Carlos Eduardo Velasquez
-  - Claubia Pereira
+  - Cláubia Pereira
   - Clarysson Alberto Melo da Silva
   ano: 2024
   tipo: congresso
@@ -356,7 +356,7 @@
   tipo: artigo
   veiculo: Nuclear Engineering and Design
   acesso_aberto: false
-  citacoes: 7
+  citacoes: 8
   id: doi-10-1016-j-nucengdes-2023-112868
   doi: 10.1016/j.nucengdes.2023.112868
   pesquisadores:
@@ -722,7 +722,7 @@
   veiculo: Journal of Fusion Energy
   acesso_aberto: true
   url_oa: https://doi.org/10.1007/s10894-016-0080-3
-  citacoes: 27
+  citacoes: 28
   resumo: Spent fuel reprocessed by UREX+ technique and spiked with thorium was submitted to a neutron irradiation in two different fusion–fission systems. One based on magnetic confinement and the other one on inertial confinement. The goal is to compare and find the better fusion system to induce transmutation with increased its efficiency. Results indicate that the fusion system based on a Tokamak has greater transmutation values.
   id: doi-10-1007-s10894-016-0080-3
   doi: 10.1007/s10894-016-0080-3
